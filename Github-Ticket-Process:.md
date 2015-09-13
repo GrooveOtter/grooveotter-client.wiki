@@ -2,6 +2,7 @@
 2.	The teams should separately review the tickets to give a thorough estimation 
 3.	On Tuesday anything unclear regarding the tickets and final estimations are determined 
 4.	Ticket Details 
+
 •	Tickets will contain the current behavior and expected behavior for the next ticket.
 •	Tickets will also contain a priority labeled.
 •	If a ticket creates unintended side behaviors that ticket will not be considered complete. 
